@@ -1,0 +1,205 @@
+/* ==========================================================================
+   Responsive Adaptations & Media Queries - Giovanni Rojas Portfolio
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Tablet Adaptations (768px - 1023px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1023px) {
+  .hero-section {
+    min-height: auto;
+    padding-top: 2rem;
+  }
+
+  .academic-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    max-width: 600px;
+  }
+
+  .bg-orb-yellow {
+    width: 180px;
+    height: 180px;
+    top: -70px;
+    right: -70px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Mobile Adaptations (< 768px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 767px) {
+  .site-header {
+    top: 0.75rem;
+    padding-inline: 0.75rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .nav-container {
+    padding: 0.5rem 1rem;
+  }
+
+  /* Hamburger Navigation Menu */
+  .nav-toggle {
+    display: flex;
+  }
+
+  .nav-menu {
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 0;
+    right: 0;
+    background-color: var(--color-white);
+    border: 2px solid var(--color-border-dark);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-block-md);
+    flex-direction: column;
+    padding: 1.5rem;
+    gap: 1.25rem;
+    display: none;
+    z-index: 150;
+  }
+
+  .nav-menu.is-open {
+    display: flex;
+    animation: menuSlideDown 0.25s ease-out forwards;
+  }
+
+  @keyframes menuSlideDown {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .nav-menu .btn-nav-cta {
+    width: 100%;
+    margin-top: 0.5rem;
+  }
+
+  /* Hero Section Mobile */
+  .hero-section {
+    padding-top: 1rem;
+    padding-bottom: 2.5rem;
+  }
+
+  .hero-title {
+    font-size: clamp(2.6rem, 13vw, 4.2rem);
+    letter-spacing: -0.02em;
+    gap: 0.1rem;
+  }
+
+  /* Slight shadow reduction on small screens to maintain sharp legibility */
+  .letter-blue,
+  .letter-red,
+  .letter-orange,
+  .letter-yellow {
+    text-shadow: 
+      1px 1px 0 var(--color-border-dark),
+      2px 2px 0 var(--color-border-dark),
+      3px 3px 0 var(--color-border-dark),
+      0 6px 10px rgba(0, 0, 0, 0.15);
+  }
+
+  .hero-cta-group {
+    flex-direction: column;
+    width: 100%;
+    gap: 0.9rem;
+  }
+
+  .hero-cta-group .btn {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  /* Academic Cards Stack to 1 Column */
+  .academic-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .academic-card {
+    padding: 1.5rem 1.25rem;
+  }
+
+  /* Contact Grid */
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  /* Footer Mobile */
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+
+  /* Reduce non-essential ambient shapes */
+  .shape-dot-grid,
+  .shape-cube-mini:nth-child(even) {
+    display: none;
+  }
+
+  .bg-orb-yellow {
+    width: 140px;
+    height: 140px;
+    top: -50px;
+    right: -50px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Narrow Mobile (320px - 380px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 380px) {
+  .hero-title {
+    font-size: 2.35rem;
+  }
+
+  .eyebrow-badge {
+    font-size: 0.7rem;
+    padding: 0.35rem 0.75rem;
+  }
+
+  .btn {
+    padding: 0.65rem 1.1rem;
+    font-size: 0.88rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Reduced Motion Preferences
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .iso-float-slow,
+  .iso-float-mid,
+  .iso-float-fast,
+  .eyebrow-dot {
+    animation: none !important;
+  }
+
+  .block-letter:hover,
+  .academic-card:hover,
+  .btn:hover {
+    transform: none !important;
+  }
+}

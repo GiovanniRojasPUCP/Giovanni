@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" fill="none" class="isometric-scene-svg" aria-hidden="true">
+  <defs>
+    <!-- Soft Isometric Ambient Shadows -->
+    <filter id="iso-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#171717" flood-opacity="0.12"/>
+    </filter>
+    <filter id="iso-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Isometric Ground Scaffold / Grid Lines -->
+  <g class="iso-grid" stroke="#E2DFD9" stroke-width="1.5" stroke-dasharray="4 6" opacity="0.8">
+    <line x1="150" y1="310" x2="450" y2="135" />
+    <line x1="250" y1="360" x2="650" y2="130" />
+    <line x1="450" y1="360" x2="800" y2="155" />
+    <line x1="350" y1="110" x2="750" y2="340" />
+    <line x1="150" y1="170" x2="550" y2="360" />
+    <line x1="50" y1="230" x2="350" y2="360" />
+  </g>
+
+  <!-- Ground Shadows -->
+  <g class="iso-ground-shadows" fill="#171717" fill-opacity="0.06">
+    <ellipse cx="230" cy="315" rx="75" ry="32" />
+    <ellipse cx="450" cy="325" rx="110" ry="42" />
+    <ellipse cx="680" cy="295" rx="85" ry="34" />
+  </g>
+
+  <!-- LEFT GROUP: Blue & Yellow Stacked Engineering Block with Scaffold Cube -->
+  <g id="block-group-left" class="iso-group iso-float-slow">
+    <!-- Blue Base Isometric Cube -->
+    <!-- Top Face -->
+    <polygon points="210,190 260,160 310,190 260,220" fill="#3D7DE0" />
+    <!-- Left Face -->
+    <polygon points="210,190 260,220 260,290 210,260" fill="#1E5FC4" />
+    <!-- Right Face -->
+    <polygon points="260,220 310,190 310,260 260,290" fill="#123E85" />
+    
+    <!-- Cylindrical Pegs / Studs (Toy construction feel) -->
+    <ellipse cx="260" cy="180" rx="16" ry="9" fill="#5C96EE" />
+    <path d="M244,180 v-8 a16,9 0 0,1 32,0 v8 Z" fill="#3D7DE0" />
+    <ellipse cx="260" cy="172" rx="16" ry="9" fill="#8BB7F7" />
+
+    <!-- Red Accent Small Isometric Block on Left -->
+    <polygon points="150,225 185,205 220,225 185,245" fill="#EE584D" />
+    <polygon points="150,225 185,245 185,285 150,265" fill="#E23B2E" />
+    <polygon points="185,245 220,225 220,265 185,285" fill="#9E1F16" />
+
+    <!-- Open-Frame Scaffold Wireframe Cube (Yellow) -->
+    <g stroke="#F5B92E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M170,140 L210,115 L250,140 L210,165 Z" />
+      <path d="M170,180 L210,205 L250,180" />
+      <line x1="170" y1="140" x2="170" y2="180" />
+      <line x1="210" y1="165" x2="210" y2="205" />
+      <line x1="250" y1="140" x2="250" y2="180" />
+    </g>
+
+    <!-- Floating Mini Orange Crystal Cube -->
+    <polygon points="260,110 280,98 300,110 280,122" fill="#F8AB4B" />
+    <polygon points="260,110 280,122 280,146 260,134" fill="#F2941E" />
+    <polygon points="280,122 300,110 300,134 280,146" fill="#AB5F07" />
+  </g>
+
+  <!-- CENTER GROUP: The Main Construction Podium & Stepped Tech Blocks -->
+  <g id="block-group-center" class="iso-group iso-float-mid">
+    <!-- Large Orange Base Platform -->
+    <polygon points="360,250 450,200 540,250 450,300" fill="#F8AB4B" />
+    <polygon points="360,250 450,300 450,335 360,285" fill="#F2941E" />
+    <polygon points="360,285 450,335 540,285 450,235" fill="#AB5F07" opacity="0.2"/>
+    <polygon points="450,300 540,250 540,285 450,335" fill="#AB5F07" />
+
+    <!-- Center Blue Core Block -->
+    <polygon points="405,195 450,170 495,195 450,220" fill="#3D7DE0" />
+    <polygon points="405,195 450,220 450,265 405,240" fill="#1E5FC4" />
+    <polygon points="450,220 495,195 495,240 450,265" fill="#123E85" />
+
+    <!-- Top Yellow Crown Bevel Block -->
+    <polygon points="425,145 450,130 475,145 450,160" fill="#FCE079" />
+    <polygon points="425,145 450,160 450,185 425,170" fill="#F5B92E" />
+    <polygon points="450,160 475,145 475,170 450,185" fill="#B88514" />
+
+    <!-- Tech Circuit / Chip Detail on Side -->
+    <line x1="418" y1="210" x2="438" y2="221" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+    <circle cx="438" cy="221" r="3.5" fill="#FFFFFF" opacity="0.9"/>
+    <line x1="418" y1="225" x2="432" y2="233" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+    <circle cx="432" cy="233" r="2.5" fill="#FFFFFF" opacity="0.9"/>
+
+    <!-- Red Stepped Block Right of Center -->
+    <polygon points="495,215 530,195 565,215 530,235" fill="#EE584D" />
+    <polygon points="495,215 530,235 530,270 495,250" fill="#E23B2E" />
+    <polygon points="530,235 565,215 565,250 530,270" fill="#9E1F16" />
+  </g>
+
+  <!-- RIGHT GROUP: Isometric Scaffold & Stacked Pillars -->
+  <g id="block-group-right" class="iso-group iso-float-fast">
+    <!-- Isometric Red Tower Base -->
+    <polygon points="620,180 670,150 720,180 670,210" fill="#EE584D" />
+    <polygon points="620,180 670,210 670,280 620,250" fill="#E23B2E" />
+    <polygon points="670,210 720,180 720,250 670,280" fill="#9E1F16" />
+
+    <!-- Top Isometric Cylinder (Yellow Tech Drum) -->
+    <ellipse cx="670" cy="120" rx="30" ry="16" fill="#FCE079" />
+    <path d="M640,120 v30 a30,16 0 0,0 60,0 v-30 Z" fill="#F5B92E" />
+    <path d="M670,136 a30,16 0 0,0 30,-16 v30 a30,16 0 0,1 -30,16 Z" fill="#B88514" />
+    <ellipse cx="670" cy="120" rx="30" ry="16" fill="#FCE079" stroke="#B88514" stroke-width="1" />
+
+    <!-- Mini Blue Cube on top -->
+    <polygon points="655,75 670,66 685,75 670,84" fill="#3D7DE0" />
+    <polygon points="655,75 670,84 670,98 655,89" fill="#1E5FC4" />
+    <polygon points="670,84 685,75 685,89 670,98" fill="#123E85" />
+
+    <!-- Open-Frame Scaffold Wireframe (Blue) -->
+    <g stroke="#1E5FC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M710,195 L750,170 L790,195 L750,220 Z" />
+      <path d="M710,235 L750,260 L790,235" />
+      <line x1="710" y1="195" x2="710" y2="235" />
+      <line x1="750" y1="220" x2="750" y2="260" />
+      <line x1="790" y1="195" x2="790" y2="235" />
+    </g>
+  </g>
+
+  <!-- Ambient Floating Geometric Sparks / Toy Elements -->
+  <g class="iso-particles" opacity="0.85">
+    <!-- Plus Symbols -->
+    <path d="M120,130 h16 M128,122 v16" stroke="#E23B2E" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M330,80 h14 M337,73 v14" stroke="#1E5FC4" stroke-width="3" stroke-linecap="round"/>
+    <path d="M570,95 h14 M577,88 v14" stroke="#F2941E" stroke-width="3" stroke-linecap="round"/>
+    <path d="M800,120 h16 M808,112 v16" stroke="#F5B92E" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Small Colorful Spheres / Dots -->
+    <circle cx="160" cy="80" r="7" fill="#F5B92E"/>
+    <circle cx="370" cy="130" r="5" fill="#E23B2E"/>
+    <circle cx="610" cy="65" r="8" fill="#1E5FC4"/>
+    <circle cx="780" cy="70" r="6" fill="#F2941E"/>
+
+    <!-- Floating Diamond / Isometric Flat Tiles -->
+    <polygon points="90,200 105,190 120,200 105,210" fill="#F2941E"/>
+    <polygon points="820,230 835,220 850,230 835,240" fill="#3D7DE0"/>
+  </g>
+</svg>
